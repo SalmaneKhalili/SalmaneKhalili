@@ -1,8 +1,8 @@
 
 ## Work in progress:
-# Scopelog
+#### Scopelog
 [A tool for better log reading, wrote the MVP in python, currently working on fixing some bugs and making itmore modular.](https://github.com/SalmaneKhalili/ScopeLog)
-# ServiceMonitor
+#### ServiceMonitor
 [A tool for monitoring URLS, currently adding proper failure checks and benchmarking](https://github.com/SalmaneKhalili/ServiceMonitor)
 ## My work on Google summer of code:
 https://github.com/SalmaneKhalili/GSoC-Doc/blob/main/gsoc2026/FP_SUPPORT_REPORT.md
